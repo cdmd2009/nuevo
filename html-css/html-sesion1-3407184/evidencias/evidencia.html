@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Card</title>
+<style>
+  body {
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .card {
+    width: 280px;
+    background: #484747;
+    border-radius: 20px;
+    padding-top: 70px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  }
+
+  .card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 15px;
+    object-fit: cover;
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid #f8a41e;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  .card button {
+    background: #f8a41e;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .card button:hover {
+    background: #f8a41e;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <img src="retrato.jpeg" alt="Retrato">
+  <div class="card-content">
+    <h2>Samuel Techton</h2>
+    <p>
+      Software engineer with a knack for problem-solving, I thrive on coding
+      challenges and crafting elegant solutions.
+    </p>
+    <button>Follow</button>
+  </div>
+</div>
+
+</body>
+</html>

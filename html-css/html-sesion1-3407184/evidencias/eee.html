@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<style>
+  body {
+    background: #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+  }
+
+  .card {
+    width: 280px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* CONTENEDOR DEL BORDE */
+  .image-wrapper {
+    background: #f8a41e;
+    padding: 10px; /* grosor del borde */
+    border-radius: 20px;
+  }
+
+  .image-wrapper img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+  }
+
+  .content {
+    background: #4a4a4a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: -40px;
+    position: relative;
+    z-index: 2;
+  }
+  
+  .card button {
+    background: #f8a41e;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  h3 {
+    margin: 0 0 10px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+  <div class="image-wrapper">
+    <img src="retrato.jpeg" alt="Retrato">
+  </div>
+
+  <div class="content">
+    <h3>Manuel Murillo</h3>
+    <p>
+      Software engineer with a knack for problem-solving, I thrive on coding
+      challenges and crafting elegant solutions.
+    </p>
+    <button>Follow</button>
+  </div>
+
+</div>
+
+</body>
+</html>
